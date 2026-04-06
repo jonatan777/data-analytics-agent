@@ -1,0 +1,35 @@
+# Secrets
+.env
+.openclaude-profile.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+
+# Data / outputs
+data/
+charts/
+outputs/
+report.pdf
+outputs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.openclaude-profile.json
+
+# OS
+.DS_Store
+Thumbs.db
